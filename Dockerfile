@@ -1,5 +1,5 @@
 # shiftleft-go-demo needs CGO for github.com/gen2brain/go-unarr (libunarr).
-FROM golang:1.22-bookworm AS builder
+FROM golang:1.19-bullseye AS builder
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     gcc libc6-dev libunarr-dev \
